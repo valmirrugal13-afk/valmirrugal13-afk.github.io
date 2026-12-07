@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valmirrugal13-afk.github.io/sitemap.xml
